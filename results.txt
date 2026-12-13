@@ -1,0 +1,18 @@
+CONCURRENT KEY VALUE STORE
+PERFORMANCE RESULTS
+
+Test 1: 1 Thread
+Average Latency:
+Throughput:
+
+Test 2: 2 Threads
+Average Latency:
+Throughput:
+
+Test 3: 4 Threads
+Average Latency:
+Throughput:
+
+Test 4: 8 Threads
+Average Latency:
+Throughput:
